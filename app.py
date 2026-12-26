@@ -1,3 +1,4 @@
+
 from flask import Flask
 from redis import Redis
 
@@ -11,7 +12,7 @@ def hello():
     return f"""
     <html>
         <body>
-            <h1>Page Visit Counter</h1>
+            <h1>Page Visit Counter v2 (running on Kubernetes)</h1>
             <p>This webpage has been viewed <b>{counter}</b> time(s)</p>
             <a href="/reset">Reset Counter</a>
         </body>
